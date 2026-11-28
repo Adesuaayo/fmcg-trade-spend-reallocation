@@ -1,0 +1,41 @@
+{
+  "name": "Trade Spend - Portfolio",
+  "dataColors": ["#C0442B","#00897B","#B8860B","#15242E","#5A6E78","#8C99A0","#DD8A74","#7E2A1B"],
+  "background": "#F6F7F4",
+  "foreground": "#15242E",
+  "tableAccent": "#1E6F68",
+  "good": "#1E6F68", "neutral": "#B8860B", "bad": "#C0442B",
+  "maximum": "#C0442B", "center": "#F6F7F4", "minimum": "#1E6F68",
+  "textClasses": {
+    "title":    { "fontFace": "Segoe UI Semibold", "fontSize": 16, "color": "#15242E" },
+    "header":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#15242E" },
+    "label":    { "fontFace": "Segoe UI", "fontSize": 10, "color": "#15242E" },
+    "callout":  { "fontFace": "Segoe UI", "fontSize": 36, "color": "#C0442B" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#15242E" } }, "radius": 2 }],
+        "visualHeader": [{ "show": false }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#15242E" } },
+                    "background": { "solid": { "color": "#FFFFFF" } },
+                    "alignment": "left", "fontSize": 11, "fontFamily": "Segoe UI Semibold" }],
+        "categoryAxis": [{ "showAxisTitle": false, "labelColor": { "solid": { "color": "#15242E99" } },
+                           "fontSize": 9, "gridlineShow": false }],
+        "valueAxis":    [{ "showAxisTitle": false, "labelColor": { "solid": { "color": "#15242E99" } },
+                           "fontSize": 9, "gridlineColor": { "solid": { "color": "#15242E1F" } },
+                           "gridlineThickness": 1 }],
+        "legend": [{ "show": true, "position": "Top", "showTitle": false,
+                     "labelColor": { "solid": { "color": "#15242E" } }, "fontSize": 9 }],
+        "labels": [{ "color": { "solid": { "color": "#15242E" } }, "fontSize": 9 }]
+      }
+    },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#F6F7F4" } }, "transparency": 0 }],
+                     "outspace":   [{ "color": { "solid": { "color": "#F6F7F4" } }, "transparency": 0 }] } },
+    "card": { "*": { "labels": [{ "color": { "solid": { "color": "#C0442B" } }, "fontSize": 30,
+                                  "fontFamily": "Segoe UI Semibold" }],
+                     "categoryLabels": [{ "show": true, "color": { "solid": { "color": "#15242E99" } }, "fontSize": 9 }] } },
+    "textbox": { "*": { "background": [{ "show": false }], "border": [{ "show": false }] } }
+  }
+}

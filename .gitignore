@@ -1,0 +1,23 @@
+# Raw data. dunnhumby's terms do not permit redistribution.
+dunnhumby_Breakfast-at-the-Frat/
+02-data-raw/*.xlsx
+02-data-raw/*.pdf
+
+# Derived data, rebuildable from the pipeline
+03-data-clean/*.duckdb
+03-data-clean/*.parquet
+07-dashboard/data/*.parquet
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Office and OS temp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
